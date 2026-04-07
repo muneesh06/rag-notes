@@ -1,0 +1,9 @@
+Project Notes
+
+RAG (Retrieval-Augmented Generation) adds a retrieval step before answering.
+The workflow is: ingest files, split into chunks, embed, retrieve top chunks, and then answer using the retrieved context.
+
+This repo keeps it simple:
+- TF-IDF retrieval (fast, local)
+- Extractive answer (pulls the best sentences)
+- Clear, readable code

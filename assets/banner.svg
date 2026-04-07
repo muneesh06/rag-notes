@@ -1,0 +1,14 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#grad)" rx="24"/>
+  <circle cx="1020" cy="80" r="120" fill="white" fill-opacity="0.12"/>
+  <circle cx="980" cy="220" r="160" fill="white" fill-opacity="0.08"/>
+  <text x="64" y="150" font-family="Verdana, sans-serif" font-size="68" fill="white" font-weight="700">RAG Notes</text>
+  <text x="64" y="205" font-family="Verdana, sans-serif" font-size="26" fill="white" fill-opacity="0.9">Tiny local retrieval for fast answers</text>
+</svg>
